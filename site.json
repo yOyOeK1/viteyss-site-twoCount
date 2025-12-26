@@ -1,0 +1,16 @@
+{
+    "oName": "s_vystwoCountPage",
+    "o": null,
+    "dir": "viteyss-site-twoCount",
+    "asModule": true,
+    "asVite": true,
+    "asPlugin": true,
+    "jssrc":["c_vys_twoCount_Page.js"],
+    "enable": true,
+    "author": "Bartłomiej Ceglik <yoyoek@wp.pl>",
+    "ver": "0.0.1",
+    "desc": "Front end for vy2count.",
+    "otdm":{
+        "playground": false
+    }
+}
